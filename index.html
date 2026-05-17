@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="it">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Gestione Farmaci
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+<body>
+
+  <h1>
+    Gestione Farmaci
+  </h1>
+
+  <!-- FORM AGGIUNTA -->
+
+  <div class="form-container">
+
+    <input
+      type="text"
+      id="nome"
+      placeholder="Nome farmaco"
+    >
+
+    <input
+      type="text"
+      id="principioAttivo"
+      placeholder="Principio attivo"
+    >
+
+    <input
+      type="number"
+      id="quantita"
+      placeholder="Quantità"
+    >
+
+    <!-- UNITÀ -->
+
+    <select id="unita">
+
+      <option value="cp">
+        Compresse
+      </option>
+
+      <option value="gocce">
+        Gocce
+      </option>
+
+      <option value="bustine">
+        Bustine
+      </option>
+
+      <option value="ml">
+        ml
+      </option>
+
+      <option value="fiale">
+        Fiale
+      </option>
+
+    </select>
+
+    <!-- CONSUMO GIORNALIERO -->
+
+    <input
+      type="number"
+      id="consumoGiornaliero"
+      placeholder="Consumo giornaliero"
+    >
+
+    <input
+      type="date"
+      id="scadenza"
+    >
+
+    <button id="salva">
+
+      Aggiungi Farmaco
+
+    </button>
+
+  </div>
+
+  <!-- TABELLA -->
+
+  <table>
+
+    <thead>
+
+      <tr>
+
+        <th>
+          Nome
+        </th>
+
+        <th>
+          Quantità
+        </th>
+
+        <th>
+          Durata
+        </th>
+
+        <th>
+          Scadenza
+        </th>
+
+        <th>
+          Azioni
+        </th>
+
+      </tr>
+
+    </thead>
+
+    <tbody id="listaFarmaci">
+
+    </tbody>
+
+  </table>
+
+  <!-- MODALE DETTAGLI -->
+
+  <div
+    id="modalDettaglio"
+    class="modal"
+  >
+
+    <div class="modal-content">
+
+      <span
+        id="chiudiModal"
+        class="close"
+      >
+
+        &times;
+
+      </span>
+
+      <h2>
+        Dettaglio Farmaco
+      </h2>
+
+      <p>
+
+        <strong>
+          Nome:
+        </strong>
+
+        <span id="dettaglioNome">
+
+        </span>
+
+      </p>
+
+      <p>
+
+        <strong>
+          Principio attivo:
+        </strong>
+
+        <span id="dettaglioPrincipio">
+
+        </span>
+
+      </p>
+
+      <p>
+
+        <strong>
+          Quantità:
+        </strong>
+
+        <span id="dettaglioQuantita">
+
+        </span>
+
+        <span id="dettaglioUnita">
+
+        </span>
+
+      </p>
+
+      <p>
+
+        <strong>
+          Durata:
+        </strong>
+
+        <span id="dettaglioDurata">
+
+        </span>
+
+      </p>
+
+      <p>
+
+        <strong>
+          Scadenza:
+        </strong>
+
+        <span id="dettaglioScadenza">
+
+        </span>
+
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="renderer.js">
+
+  </script>
+
+</body>
+
+</html>

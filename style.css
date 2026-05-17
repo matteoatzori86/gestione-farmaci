@@ -1,0 +1,301 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+  background-color: #f4f6f9;
+
+  margin: 0;
+
+  padding: 20px;
+}
+
+h1 {
+
+  text-align: center;
+
+  color: #333;
+}
+
+/* ======================
+   FORM
+====================== */
+
+.form-container {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  justify-content: center;
+
+  margin-bottom: 25px;
+}
+
+.form-container input,
+.form-container select,
+.form-container button {
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ccc;
+
+  font-size: 14px;
+}
+
+.form-container button {
+
+  background-color: #007bff;
+
+  color: white;
+
+  border: none;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.form-container button:hover {
+
+  background-color: #0056b3;
+}
+
+/* ======================
+   TABELLA
+====================== */
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background-color: white;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+th {
+
+  background-color: #007bff;
+
+  color: white;
+
+  padding: 12px;
+
+  text-align: center;
+}
+
+td {
+
+  padding: 12px;
+
+  border-bottom: 1px solid #eee;
+
+  text-align: center;
+}
+
+tr:hover {
+
+  background-color: #f8f9fa;
+}
+
+/* ======================
+   BOTTONI
+====================== */
+
+button {
+
+  padding: 8px 12px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.salva-quantita {
+
+  background-color: #28a745;
+
+  color: white;
+
+  margin-right: 5px;
+}
+
+.salva-quantita:hover {
+
+  background-color: #218838;
+}
+
+.elimina-btn {
+
+  background-color: #dc3545;
+
+  color: white;
+}
+
+.elimina-btn:hover {
+
+  background-color: #c82333;
+}
+
+/* ======================
+   INPUT QUANTITÀ
+====================== */
+
+.quantita-input {
+
+  width: 70px;
+
+  text-align: center;
+
+  padding: 5px;
+
+  border-radius: 5px;
+
+  border: 1px solid #ccc;
+}
+
+/* ======================
+   FARMACO CLICCABILE
+====================== */
+
+.farmaco-btn {
+
+  background: none;
+
+  border: none;
+
+  color: #007bff;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  font-size: 15px;
+}
+
+.farmaco-btn:hover {
+
+  text-decoration: underline;
+}
+
+/* ======================
+   MODALE
+====================== */
+
+.modal {
+
+  display: none;
+
+  position: fixed;
+
+  z-index: 1000;
+
+  left: 0;
+
+  top: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+
+  background-color: white;
+
+  margin: 10% auto;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  width: 400px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+  position: relative;
+}
+
+.modal-content h2 {
+
+  margin-top: 0;
+
+  color: #333;
+}
+
+.close {
+
+  position: absolute;
+
+  top: 10px;
+
+  right: 15px;
+
+  font-size: 22px;
+
+  cursor: pointer;
+
+  color: #888;
+}
+
+.close:hover {
+
+  color: black;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media (max-width: 768px) {
+
+  .form-container {
+
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .modal-content {
+
+    width: 90%;
+  }
+
+  table {
+
+    font-size: 14px;
+  }
+}
+/* ======================
+   FARMACI SCADUTI
+====================== */
+
+.farmaco-scaduto {
+
+  background-color: #ffb3b3 !important;
+}
+
+/* ======================
+   SCADENZA ENTRO 30 GIORNI
+====================== */
+
+.farmaco-scadenza {
+
+  background-color: #fff3b0 !important;
+}
